@@ -1,0 +1,293 @@
+\documentclass[10pt,a4paper]{article}
+
+% ============================================================
+% PACKAGES
+% ============================================================
+
+\usepackage[
+    top=0.45in,
+    bottom=0.45in,
+    left=0.65in,
+    right=0.65in
+]{geometry}
+
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{array}
+\usepackage{ifthen}
+\usepackage{microtype}
+
+% ============================================================
+% GENERAL SETTINGS
+% ============================================================
+
+\pagestyle{empty}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\setlist[itemize]{
+    leftmargin=1.2em,
+    itemsep=1pt,
+    topsep=2pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+% ============================================================
+% SECTION FORMATTING
+% ============================================================
+
+\titleformat{\section}
+    {\large\bfseries}
+    {}
+    {0em}
+    {}
+    [\vspace{-0.45em}\rule{\textwidth}{0.5pt}]
+
+\titlespacing*{\section}
+    {0pt}
+    {5pt}
+    {3pt}
+
+% ============================================================
+% CUSTOM COMMANDS
+% ============================================================
+
+% Education / Experience entry
+\newcommand{\resumeEntry}[4]{
+    \textbf{#1} \hfill #2\\
+    \textit{#3} \hfill \textit{#4}
+}
+
+% Project entry
+\newcommand{\projectEntry}[2]{
+    \textbf{#1} \hfill #2
+}
+
+% Bullet
+\newcommand{\resumeBullet}[1]{
+    \item #1
+}
+
+% ============================================================
+% DOCUMENT
+% ============================================================
+
+\begin{document}
+
+% ============================================================
+% HEADER
+% ============================================================
+
+\begin{center}
+
+    {\LARGE \textbf{VÕ LÊ GIA HUY}}
+
+    \vspace{3pt}
+
+    \small
+    Ho Chi Minh City, Vietnam
+    \quad $\mid$ \quad
+    +84 896 516 147
+    \quad $\mid$ \quad
+    \href{mailto:24122004@student.hcmus.edu.vn}{24122004@student.hcmus.edu.vn}
+
+    \vspace{2pt}
+
+    \small
+    \href{https://github.com/GiaHuy-2546}{https://github.com/GiaHuy-2546}
+    \quad $\mid$ \quad
+    \href{https://orcid.org/0009-0009-0541-5209}
+    {https://orcid.org/0009-0009-0541-5209}
+
+\end{center}
+
+% ============================================================
+% EDUCATION
+% ============================================================
+
+\section{Education}
+
+\resumeEntry
+    {University of Science - VNU HCM}
+    {Ho Chi Minh City, Vietnam}
+    {Bachelor of Science in Artificial Intelligence}
+    {Expected Graduation: 2028}
+
+\vspace{2pt}
+
+\textbf{GPA:} 9.31/10.00
+% \quad $\mid$ \quad
+% \textbf{Relevant Coursework:}
+% Mathematics for Artificial Intelligence, Data Structures and Algorithms, Database Systems
+
+% ============================================================
+% RESEARCH INTERESTS
+% ============================================================
+
+\section{Research Interests}
+
+Machine Learning, Large Language Models, Multimodal AI, Computer Vision.
+
+% ============================================================
+% PUBLICATIONS
+% ============================================================
+
+\section{Publications}
+
+\textbf{MOSAIC: A Multimodal Query-Decomposition and Adaptive Fusion System for Interactive Vietnamese Video Retrieval} \\
+Minh Duc Tran Le, Gia Huy Vo Le, Xuan Bach Tran, Van Khoi Tu, Bao Phuc Le. \\
+\textit{SOICT 2026 -- Symposium on Information and Communication Technology}, 2026.
+
+\vspace{5pt}
+
+\textbf{ATLAS: Adaptive Temporal Low-rank Alignment System for AI Challenge 2025} \\
+Dong Quan Ngo Nguyen, Nhat Bao Vo, Phuc Nguyen Pham, Gia Huy Vo Le, Thien
+Bao Ha Van. \\
+\textit{SOICT 2025 -- Symposium on Information and Communication Technology}, 2025.
+
+% ============================================================
+% TECHNICAL SKILLS
+% ============================================================
+
+\section{Technical Skills}
+
+\textbf{Programming:}
+Python, C++, SQL
+
+\vspace{2pt}
+
+\textbf{AI / Machine Learning:}
+PyTorch, Scikit-learn, Transformers, Computer Vision, NLP, LLMs, Multimodal AI, Embeddings
+
+\vspace{2pt}
+
+\textbf{AI Frameworks / Models:}
+CLIP, YOLO, Hugging Face Transformers, Whisper
+
+\vspace{2pt}
+
+\textbf{Tools:}
+Git, GitHub, Docker
+
+% ============================================================
+% PROJECTS
+% ============================================================
+
+\section{Projects}
+
+% ------------------------------------------------------------
+% PROJECT 1
+% ------------------------------------------------------------
+
+\projectEntry
+    {AIC Multimodal Video Retrieval System}
+    {2026}
+    
+\textit{Tools \& Technologies:} Python, CLIP, SigLIP2, Whisper, OCR, FAISS, Milvus, BM25, RapidFuzz.
+\begin{itemize}
+
+    \resumeBullet{
+        Developed a multimodal video retrieval pipeline for Vietnamese
+        natural-language queries over large-scale video datasets.
+    }
+
+    \resumeBullet{
+        Implemented visual and textual retrieval using CLIP, SigLIP2,
+        Whisper, OCR, dense embeddings, and semantic search.
+    }
+
+    \resumeBullet{
+        Combined BM25, RapidFuzz, vector similarity, and
+        Reciprocal Rank Fusion (RRF) to improve retrieval quality.
+    }
+
+\end{itemize}
+
+\vspace{5pt}
+
+% ------------------------------------------------------------
+% PROJECT 2
+% ------------------------------------------------------------
+
+% ------------------------------------------------------------
+% PROJECT: AI Story Adventure
+% ------------------------------------------------------------
+
+\projectEntry
+    {AI Story Adventure}
+    {2026}
+
+\textit{Tools \& Technologies:} Python, FastAPI, SQLite, FAISS, Unity, Stable Diffusion, Groq, Gemini, Llama.
+\begin{itemize}
+
+    \resumeBullet{
+        Engineered an asynchronous Python/FastAPI backend integrated with a Unity frontend to orchestrate a real-time, LLM-driven text-based RPG, utilizing a Stable Diffusion model for image generation.
+    }
+
+    \resumeBullet{
+        Developed a Hybrid Memory System combining SQLite (WAL mode) for structured game state management and FAISS (Vector DB) for RAG-based semantic context retrieval.
+    }
+
+    \resumeBullet{
+        Orchestrated a multi-agent LLM architecture (Groq, Gemini, Llama) to handle NLP intent classification and strict JSON data extraction.
+    }
+
+\end{itemize}
+
+
+\vspace{5pt}
+
+% ------------------------------------------------------------
+% PROJECT 3
+% ------------------------------------------------------------
+\projectEntry
+    {Speech Emotion Recognition (ML \& DL)}
+    {2024}
+
+\textit{Tools \& Technologies:} Python, Scikit-learn, TensorFlow, Librosa, NumPy, Pandas, Tkinter.
+
+\begin{itemize}
+
+    \resumeBullet{
+        Trained and benchmarked traditional ML classifiers (Decision Tree, Extra Trees, KNN) against a Deep Neural Network to classify multi-class speech emotions.
+    }
+
+    \resumeBullet{
+        Evaluated model performance using Cross-Validation and Confusion Matrices, implementing overlapping temporal chunking and majority voting for long audio inference.
+    }
+
+\end{itemize}
+
+% ============================================================
+% AWARDS & CERTIFICATIONS
+% ============================================================
+
+\section{Awards}
+
+\begin{itemize}
+
+    \resumeBullet{
+        \textbf{HCMUS Academic Encouragement Scholarship:} Semester 1 -- 2024
+    }
+
+\end{itemize}
+
+% ============================================================
+% LANGUAGES
+% ============================================================
+
+\section{Languages}
+
+\textbf{Vietnamese:} Native
+\quad $\mid$ \quad
+\textbf{English:} VSTEP 7.0/10.0
+
+% ============================================================
+% END
+% ============================================================
+
+\end{document}
