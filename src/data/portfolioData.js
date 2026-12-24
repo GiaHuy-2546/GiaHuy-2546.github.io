@@ -115,23 +115,32 @@ export const UI_COPY = {
         },
       ],
     },
-    experience: {
+    gallery: {
       index: '02',
+      title: 'Journey & Highlights',
+      pause: 'Pause',
+      play: 'Play',
+      prev: 'Previous photo',
+      next: 'Next photo',
+      zoom: 'View full size',
+      close: 'Close',
+    },
+    experience: {
+      index: '03',
       title: 'Experience & Learning Journey',
       subtitle: 'Publications and key takeaways gained across research, hackathons, and engineering teams.',
       publicationsLabel: 'Peer-Reviewed Publications',
       items: [
         {
           period: '2026',
-          role: 'MLAI Hackathon 2026 — Top 12 Track TMA (Decision Intelligence)',
+          role: 'MLAI Hackathon 2026 — Top 12 Track TMA',
           org: 'Team BachKiQua • Through Project: UniAdvisor',
-          type: 'Hackathon Top 12',
+          type: 'Hackathon',
           bullets: [
-            'Reached Top 12 Track TMA at MLAI Hackathon 2026; learned how to turn industry mentor feedback (TMA Solutions Seminar) into a scoped decision-intelligence product deployed on Vercel.',
-            'Learned to draw a strict boundary between AI and deterministic rules: using compact CPU models only for intent/major suggestions while keeping admission ranking 100% auditable.',
-            'Gained hands-on experience designing synthetic LLM training pipelines tested on an unseen model family (Mistral) alongside manual data auditing and privacy-by-design APIs.',
+            'Collaborated with Team BachKiQua to build UniAdvisor, a web app helping Vietnamese grade-12 students choose majors and plan 15 university wishes across 159 universities in Hà Nội and TP.HCM.',
+            'Practiced combining deterministic admission rules with lightweight CPU ML models (major suggestion and intent classification) in a FastAPI + React web application.',
           ],
-          stack: ['Decision Intelligence', 'AI vs. Rules Design', 'Synthetic Data Eval', 'Teamwork'],
+          stack: ['Python', 'FastAPI', 'React', 'Scikit-learn', 'Teamwork'],
         },
         {
           period: '2025 – 2026',
@@ -185,7 +194,7 @@ export const UI_COPY = {
       },
     ],
     projects: {
-      index: '03',
+      index: '04',
       title: 'Projects',
       subtitle: 'Academic, competition, and collaborative software projects with public source links.',
       filters: [
@@ -203,7 +212,7 @@ export const UI_COPY = {
       modalArchitecture: 'Tools & Technologies Used',
     },
     skills: {
-      index: '04',
+      index: '05',
       title: 'Technical Skills',
       subtitle: 'Core languages, AI concepts, and tools I work with regularly (project-specific tools are listed per project).',
       groups: [
@@ -235,7 +244,7 @@ export const UI_COPY = {
       ],
     },
     education: {
-      index: '05',
+      index: '06',
       title: 'Education, Awards & Languages',
       subtitle: 'Academic foundation, honors, and verified research credentials.',
       gpaLabel: 'Cumulative GPA',
@@ -244,7 +253,7 @@ export const UI_COPY = {
       researchIdLabel: 'ORCID',
     },
     contact: {
-      index: '06',
+      index: '07',
       title: 'Get in Touch',
       subtitle:
         'Interested in AI Engineering, LLM Systems, or Multimodal Retrieval internships and research collaborations? Feel free to reach out directly.',
@@ -316,23 +325,32 @@ export const UI_COPY = {
         },
       ],
     },
-    experience: {
+    gallery: {
       index: '02',
+      title: 'Hành trình & Khoảnh khắc',
+      pause: 'Tạm dừng',
+      play: 'Tự động phát',
+      prev: 'Ảnh trước',
+      next: 'Ảnh tiếp theo',
+      zoom: 'Xem toàn màn hình',
+      close: 'Đóng',
+    },
+    experience: {
+      index: '03',
       title: 'Kinh nghiệm & Quá trình Học hỏi',
       subtitle: 'Công bố khoa học và những bài học rút ra qua từng dự án, cuộc thi và làm việc nhóm.',
       publicationsLabel: 'Công bố Khoa học',
       items: [
         {
           period: '2026',
-          role: 'MLAI Hackathon 2026 — Top 12 Bảng TMA (Decision Intelligence)',
+          role: 'MLAI Hackathon 2026 — Top 12 Bảng TMA',
           org: 'Đội BachKiQua • Qua dự án: UniAdvisor',
-          type: 'Top 12 Hackathon',
+          type: 'Hackathon',
           bullets: [
-            'Đạt Top 12 Bảng TMA tại MLAI Hackathon 2026; học cách tiếp thu góp ý từ chuyên gia TMA Solutions để hoàn thiện sản phẩm hỗ trợ ra quyết định và triển khai trên Vercel.',
-            'Rèn luyện tư duy phân định vai trò giữa AI và bộ quy tắc: dùng mô hình CPU gọn nhẹ cho gợi ý ngành/phân loại ý định, còn xếp hạng nguyện vọng đảm bảo minh bạch, tái lập được.',
-            'Tích lũy kinh nghiệm thiết kế pipeline dữ liệu tổng hợp từ LLM và kiểm thử chéo trên dòng mô hình chưa từng thấy (Mistral), kết hợp rà soát dữ liệu thật và bảo mật dữ liệu cá nhân.',
+            'Phối hợp cùng đội BachKiQua xây dựng UniAdvisor — ứng dụng web hỗ trợ học sinh lớp 12 chọn ngành và xếp 15 nguyện vọng đại học tại 159 trường ở Hà Nội và TP.HCM.',
+            'Rèn luyện cách kết hợp bộ quy tắc xét tuyển cố định với mô hình học máy nhẹ chạy trên CPU (gợi ý nhóm ngành và phân loại yêu cầu) trên nền tảng FastAPI + React.',
           ],
-          stack: ['Decision Intelligence', 'Phân định AI & Luật', 'Đánh giá chéo LLM', 'Làm việc nhóm'],
+          stack: ['Python', 'FastAPI', 'React', 'Scikit-learn', 'Làm việc nhóm'],
         },
         {
           period: '2025 – 2026',
@@ -386,7 +404,7 @@ export const UI_COPY = {
       },
     ],
     projects: {
-      index: '03',
+      index: '04',
       title: 'Dự án',
       subtitle: 'Các dự án học thuật, cuộc thi và sản phẩm làm việc nhóm kèm liên kết mã nguồn.',
       filters: [
@@ -404,7 +422,7 @@ export const UI_COPY = {
       modalArchitecture: 'Công cụ & Công nghệ đã dùng',
     },
     skills: {
-      index: '04',
+      index: '05',
       title: 'Kỹ năng Kỹ thuật',
       subtitle: 'Ngôn ngữ, nền tảng AI và công cụ sử dụng chính (các công nghệ từng dùng riêng lẻ được liệt kê theo từng dự án).',
       groups: [
@@ -436,7 +454,7 @@ export const UI_COPY = {
       ],
     },
     education: {
-      index: '05',
+      index: '06',
       title: 'Học vấn, Giải thưởng & Ngoại ngữ',
       subtitle: 'Nền tảng học thuật, thành tích và định danh nghiên cứu khoa học.',
       gpaLabel: 'Điểm trung bình (GPA)',
@@ -445,7 +463,7 @@ export const UI_COPY = {
       researchIdLabel: 'ORCID',
     },
     contact: {
-      index: '06',
+      index: '07',
       title: 'Kết nối & Tuyển dụng',
       subtitle:
         'Mình luôn cởi mở trao đổi về các vị trí Thực tập sinh AI Engineer, LLM/RAG hoặc cơ hội nghiên cứu. Liên hệ trực tiếp qua các kênh bên dưới.',
@@ -465,6 +483,87 @@ export const UI_COPY = {
     },
   },
 };
+
+export const GALLERY_ITEMS = [
+  {
+    id: 'portrait',
+    src: '/pictures/01-portrait.jpg',
+    tag: { en: 'Personal', vi: 'Cá nhân' },
+    title: {
+      en: 'From Phú Yên to Ho Chi Minh City',
+      vi: 'Từ Phú Yên đến TP. Hồ Chí Minh',
+    },
+    caption: {
+      en: 'Born in a rural hometown in Phú Yên province, moving to Ho Chi Minh City to study and grow.',
+      vi: 'Sinh ra tại vùng quê thuộc tỉnh Phú Yên, mong muốn vào TP.HCM học tập và phát triển bản thân.',
+    },
+  },
+  {
+    id: 'aic-2025',
+    src: '/pictures/02-aic-2025.jpg',
+    tag: { en: 'AIC 2025', vi: 'AIC 2025' },
+    title: {
+      en: 'AIC HCMC 2025 Finalist & ATLAS Paper',
+      vi: 'Chung kết AIC HCMC 2025 & Paper ATLAS',
+    },
+    caption: {
+      en: 'Reached the Final Round of AI Challenge HCMC 2025. Although the final result fell short of expectations, we successfully developed the ATLAS paper.',
+      vi: 'Lọt vào vòng chung kết cuộc thi AIC HCMC 2025. Tuy không đạt được kết quả mong đợi nhưng đã phát triển thành công paper ATLAS.',
+    },
+  },
+  {
+    id: 'honors-2024-2025',
+    src: '/pictures/03-honors-2024-2025.jpg',
+    tag: { en: '2024 – 2025', vi: '2024 – 2025' },
+    title: {
+      en: 'FIT – HCMUS Academic Honor Roll',
+      vi: 'Bảng Vàng Khoa CNTT (2024 – 2025)',
+    },
+    caption: {
+      en: 'Recognized among top-performing students and commended by the Faculty of Information Technology, HCMUS.',
+      vi: 'Lọt top sinh viên có thành tích cao trong học tập, được Khoa CNTT của trường khen thưởng.',
+    },
+  },
+  {
+    id: 'aic-2026',
+    src: '/pictures/04-aic-2026.jpg',
+    tag: { en: 'AIC 2026', vi: 'AIC 2026' },
+    title: {
+      en: 'AIC HCMC 2026 Finalist — Promising Award',
+      vi: 'Chung kết AIC HCMC 2026 & Giải Tiềm năng',
+    },
+    caption: {
+      en: 'Returned to the Final Round of AIC HCMC 2026, earned the Promising Award, and advanced the system into the MOSAIC paper.',
+      vi: 'Tiếp tục lọt vào vòng chung kết và đạt giải Tiềm năng. Phát triển lên paper MOSAIC.',
+    },
+  },
+  {
+    id: 'mlai-2026',
+    src: '/pictures/05-mlai-2026.jpg',
+    tag: { en: 'MLAI 2026', vi: 'MLAI 2026' },
+    title: {
+      en: 'MLAI Hackathon 2026 Finals at HUTECH',
+      vi: 'Chung kết MLAI Hackathon 2026 tại HUTECH',
+    },
+    caption: {
+      en: 'Competed in the MLAI Hackathon 2026 Finals at HUTECH. Even without a prize, it was an invaluable experience.',
+      vi: 'Tham dự chung kết Hackathon MLAI tại HUTECH. Tuy không được giải nhưng là khoảng thời gian cực kỳ quý báu.',
+    },
+  },
+  {
+    id: 'poster-mosaic-soict-2026',
+    src: '/pictures/06-mosaic-soict-2026.jpg',
+    tag: { en: 'SOICT 2026', vi: 'SOICT 2026' },
+    title: {
+      en: 'SOICT 2026 Conference in Vũng Tàu',
+      vi: 'Hội nghị SOICT 2026 tại Vũng Tàu',
+    },
+    caption: {
+      en: 'Attended the SOICT 2026 conference in Vũng Tàu and presented the MOSAIC paper poster.',
+      vi: 'Dự hội nghị SOICT 2026 tại Vũng Tàu và trình bày poster paper MOSAIC.',
+    },
+  },
+];
 
 export const PROJECTS = [
   {

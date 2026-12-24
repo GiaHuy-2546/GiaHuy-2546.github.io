@@ -4,6 +4,7 @@ import { useScrollTracking } from './hooks/useScrollTracking';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import AboutSection from './components/AboutSection';
+import GallerySection from './components/GallerySection';
 import ExperienceSection from './components/ExperienceSection';
 import ProjectsSection from './components/ProjectsSection';
 import SkillsSection from './components/SkillsSection';
@@ -34,6 +35,7 @@ export default function App() {
       <main>
         <Hero copy={copy} />
         <AboutSection copy={copy} />
+        <GallerySection copy={copy} lang={lang} />
         <ExperienceSection copy={copy} />
         <ProjectsSection copy={copy} lang={lang} />
         <SkillsSection copy={copy} />

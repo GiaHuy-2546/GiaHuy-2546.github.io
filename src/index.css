@@ -37,6 +37,20 @@
   transform: translateY(0);
 }
 
+@keyframes galleryProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-gallery-progress {
+  transform-origin: left;
+  animation: galleryProgress 5000ms linear forwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto !important;
