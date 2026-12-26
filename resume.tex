@@ -120,17 +120,100 @@
 \vspace{2pt}
 
 \textbf{GPA:} 9.31/10.00
-% \quad $\mid$ \quad
-% \textbf{Relevant Coursework:}
-% Mathematics for Artificial Intelligence, Data Structures and Algorithms, Database Systems
 
 % ============================================================
-% RESEARCH INTERESTS
+% PROJECTS
 % ============================================================
 
-\section{Research Interests}
+\section{Projects}
 
-Machine Learning, Large Language Models, Multimodal AI, Computer Vision.
+% ------------------------------------------------------------
+% PROJECT 1
+% ------------------------------------------------------------
+
+\projectEntry
+    {AIC Multimodal Video Retrieval System}
+    {2026}
+
+\begin{itemize}
+
+    \resumeBullet{
+        Developed an interactive multimodal video retrieval system for Vietnamese
+        natural-language queries over large-scale video datasets.
+    }
+
+    \resumeBullet{
+        Built visual and textual retrieval pipelines integrating CLIP, SigLIP2,
+        Whisper ASR, OCR, and dense semantic embeddings.
+    }
+
+    \resumeBullet{
+        Implemented hybrid ranking combining BM25, RapidFuzz, and vector similarity
+        via Reciprocal Rank Fusion (RRF), alongside temporal alignment for multi-event queries.
+    }
+
+\end{itemize}
+\textit{Tools \& Technologies:} Python, CLIP, SigLIP2, Whisper, OCR, FAISS, Milvus, BM25, RapidFuzz.
+
+\vspace{5pt}
+
+% ------------------------------------------------------------
+% PROJECT 2
+% ------------------------------------------------------------
+
+\projectEntry
+    {AI Story Adventure \textnormal{\small $\mid$ \href{https://github.com/tshuu2006-AI/AI-Adventure-Game}{\underline{GitHub}}}}
+    {2026}
+
+\begin{itemize}
+
+    \resumeBullet{
+        Built a real-time, LLM-driven text-based RPG combining an asynchronous
+        Python/FastAPI backend with a Unity frontend and Stable Diffusion scene generation.
+    }
+
+    \resumeBullet{
+        Designed a Hybrid Memory System pairing SQLite (WAL mode) for structured
+        game state persistence with FAISS vector search for RAG-based semantic retrieval.
+    }
+
+    \resumeBullet{
+        Orchestrated a multi-agent LLM pipeline (Groq, Gemini, Llama) for NLP
+        intent classification, state tracking, and strict JSON schema extraction.
+    }
+
+\end{itemize}
+\textit{Tools \& Technologies:} Python, FastAPI, SQLite, FAISS, Unity, Stable Diffusion, Groq, Gemini, Llama.
+
+\vspace{5pt}
+
+% ------------------------------------------------------------
+% PROJECT 3
+% ------------------------------------------------------------
+
+\projectEntry
+    {Speech Emotion Recognition (ML \& DL) \textnormal{\small $\mid$ \href{https://github.com/dnhuphatpy06/Project2}{\underline{GitHub}}}}
+    {2024}
+
+\begin{itemize}
+
+    \resumeBullet{
+        Developed a multi-class speech emotion classification system and desktop
+        inference application trained on combined emotional speech datasets.
+    }
+
+    \resumeBullet{
+        Extracted acoustic features with Librosa and benchmarked traditional ML
+        classifiers (Decision Tree, Extra Trees, KNN) against a Deep Neural Network.
+    }
+
+    \resumeBullet{
+        Evaluated performance via Cross-Validation and Confusion Matrices, and
+        implemented overlapping temporal chunking with majority voting for long-audio inference.
+    }
+
+\end{itemize}
+\textit{Tools \& Technologies:} Python, Scikit-learn, TensorFlow, Librosa, NumPy, Pandas, Tkinter.
 
 % ============================================================
 % PUBLICATIONS
@@ -174,95 +257,6 @@ CLIP, YOLO, Hugging Face Transformers, Whisper
 Git, GitHub, Docker
 
 % ============================================================
-% PROJECTS
-% ============================================================
-
-\section{Projects}
-
-% ------------------------------------------------------------
-% PROJECT 1
-% ------------------------------------------------------------
-
-\projectEntry
-    {AIC Multimodal Video Retrieval System}
-    {2026}
-    
-\textit{Tools \& Technologies:} Python, CLIP, SigLIP2, Whisper, OCR, FAISS, Milvus, BM25, RapidFuzz.
-\begin{itemize}
-
-    \resumeBullet{
-        Developed a multimodal video retrieval pipeline for Vietnamese
-        natural-language queries over large-scale video datasets.
-    }
-
-    \resumeBullet{
-        Implemented visual and textual retrieval using CLIP, SigLIP2,
-        Whisper, OCR, dense embeddings, and semantic search.
-    }
-
-    \resumeBullet{
-        Combined BM25, RapidFuzz, vector similarity, and
-        Reciprocal Rank Fusion (RRF) to improve retrieval quality.
-    }
-
-\end{itemize}
-
-\vspace{5pt}
-
-% ------------------------------------------------------------
-% PROJECT 2
-% ------------------------------------------------------------
-
-% ------------------------------------------------------------
-% PROJECT: AI Story Adventure
-% ------------------------------------------------------------
-
-\projectEntry
-    {AI Story Adventure}
-    {2026}
-
-\textit{Tools \& Technologies:} Python, FastAPI, SQLite, FAISS, Unity, Stable Diffusion, Groq, Gemini, Llama.
-\begin{itemize}
-
-    \resumeBullet{
-        Engineered an asynchronous Python/FastAPI backend integrated with a Unity frontend to orchestrate a real-time, LLM-driven text-based RPG, utilizing a Stable Diffusion model for image generation.
-    }
-
-    \resumeBullet{
-        Developed a Hybrid Memory System combining SQLite (WAL mode) for structured game state management and FAISS (Vector DB) for RAG-based semantic context retrieval.
-    }
-
-    \resumeBullet{
-        Orchestrated a multi-agent LLM architecture (Groq, Gemini, Llama) to handle NLP intent classification and strict JSON data extraction.
-    }
-
-\end{itemize}
-
-
-\vspace{5pt}
-
-% ------------------------------------------------------------
-% PROJECT 3
-% ------------------------------------------------------------
-\projectEntry
-    {Speech Emotion Recognition (ML \& DL)}
-    {2024}
-
-\textit{Tools \& Technologies:} Python, Scikit-learn, TensorFlow, Librosa, NumPy, Pandas, Tkinter.
-
-\begin{itemize}
-
-    \resumeBullet{
-        Trained and benchmarked traditional ML classifiers (Decision Tree, Extra Trees, KNN) against a Deep Neural Network to classify multi-class speech emotions.
-    }
-
-    \resumeBullet{
-        Evaluated model performance using Cross-Validation and Confusion Matrices, implementing overlapping temporal chunking and majority voting for long audio inference.
-    }
-
-\end{itemize}
-
-% ============================================================
 % AWARDS & CERTIFICATIONS
 % ============================================================
 
@@ -284,7 +278,7 @@ Git, GitHub, Docker
 
 \textbf{Vietnamese:} Native
 \quad $\mid$ \quad
-\textbf{English:} VSTEP 7.0/10.0
+\textbf{English:} B2 Certificate (VSTEP 7/10)
 
 % ============================================================
 % END

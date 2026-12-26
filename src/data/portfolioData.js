@@ -56,7 +56,7 @@ export const PROFILE = {
     },
     {
       name: { en: 'English', vi: 'Tiếng Anh' },
-      level: { en: 'VSTEP 7.0 / 10.0', vi: 'VSTEP 7.0 / 10.0' },
+      level: { en: 'B2 Certificate (VSTEP 7/10)', vi: 'Chứng chỉ B2 (VSTEP 7/10)' },
     },
   ],
 };
